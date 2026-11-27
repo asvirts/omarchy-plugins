@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "asvirts.app-switcher",
+  "name": "App switcher",
+  "version": "1.0.0",
+  "author": "asvirts",
+  "description": "macOS-style Alt+Tab switcher: hold Alt, tap Tab, release Alt to switch",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Switcher.qml"
+  }
+}
